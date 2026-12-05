@@ -2,9 +2,9 @@
 
 # Hi, I'm Kashif 👋
 
-### Embedded systems • Microcontrollers • Practical software projects
+### Junior Engineer • Software & Project Development
 
-I enjoy building hands-on projects that connect software with the real world—from Arduino and STM32 experiments to small web applications.
+I’m a junior engineer who enjoys learning, solving practical problems, and building useful projects across software and technology.
 
 [![GitHub](https://img.shields.io/badge/GitHub-KashifAnsari2003-181717?style=flat&logo=github)](https://github.com/KashifAnsari2003)
 
@@ -14,16 +14,16 @@ I enjoy building hands-on projects that connect software with the real world—f
 
 ## Featured projects
 
-- **[Rakat Reminder](https://github.com/KashifAnsari2003/rakat-reminder)** — A reminder project.
-- **[Arduino Non-Blocking Blink](https://github.com/KashifAnsari2003/arduino-non-blocking-blink)** — An Arduino example using non-blocking timing.
-- **[POV Top — STM32 + LIS3MDL](https://github.com/KashifAnsari2003/pov-top-stm32-lis3mdl)** — An STM32/LIS3MDL-based POV project.
-- **[Spinner IMU POV](https://github.com/KashifAnsari2003/spinner-imu-pov)** — An IMU and persistence-of-vision experiment.
+- **[Rakat Reminder](https://github.com/KashifAnsari2003/rakat-reminder)** — A simple reminder project.
+- **[Escape](https://github.com/KashifAnsari2003/escape)** — A browser-based escape game project.
+- **[POV Top](https://github.com/KashifAnsari2003/pov-top-stm32-lis3mdl)** — A hardware and software project.
+- **[Spinner IMU POV](https://github.com/KashifAnsari2003/spinner-imu-pov)** — An experimental project combining motion sensing and visual effects.
 
-## What I like working on
+## Currently interested in
 
-- Embedded C/C++ and microcontrollers
-- Sensors, IMUs, and hardware/software integration
-- Small tools and applications that solve everyday problems
+- Building practical software projects
+- Learning new tools and technologies
+- Turning ideas into working prototypes
 
 ## Find me
 
@@ -32,5 +32,5 @@ I enjoy building hands-on projects that connect software with the real world—f
 ---
 
 <div align="center">
-  <i>Always learning, building, and improving one project at a time.</i>
+  <i>Learning, building, and improving one project at a time.</i>
 </div>
